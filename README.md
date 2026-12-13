@@ -8,16 +8,16 @@ Final project for the Unreal Engine 1 course (GameLab, KBTU, Fall 2026).
 ## Links
 
 - Packaged Windows build: see [Releases](../../releases) (`TheVideogame228_Build.zip`)
-- Full gameplay video: LINK_FULL_VIDEO
-- Final project levels video (Upside Down + Museum): LINK_NEW_LEVELS_VIDEO
+- Full gameplay video: https://youtu.be/zc1725IEc0I
+- Final project levels video (Upside Down + Museum): https://youtu.be/IZxRL231HfU
 
 ## How to play the build
 
 1. Download and unzip `TheVideogame228_Build.zip`.
-2. Run `Level1_08_09_26.exe`.
+2. Run `TheVideogame228.exe`.
 3. Choose a mode in the main menu: **Play**, **Upside Down** or **Museum**.
 
-**Controls:** WASD - move, Space - jump, Mouse - camera, E - interact (car shop).
+**Controls:** WASD - move, Space - jump, Mouse - camera, E - interact.
 
 ## How to open the project
 
